@@ -1,0 +1,1 @@
+This project includes a software license only if you add one. Third-party dependencies retain their respective licenses.
